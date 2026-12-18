@@ -1,0 +1,106 @@
+{
+  "interval_minutes": 3,
+  "cooldown_minutes": 60,
+  "channel_semantic_cooldown_minutes": 30,
+  "max_feed_age_hours": 24,
+  "http_timeout_seconds": 12,
+  "max_workers": 8,
+  "circuit_breaker_threshold": 3,
+  "circuit_breaker_minutes": 15,
+  "health_alert_cooldown_minutes": 120,
+  "notify_agent": "antigravity",
+  "proxy": "",
+  "sources": {
+    "dmit_dmitea": {
+      "enabled": true,
+      "kind": "dmitea",
+      "vendor_group": "DMIT",
+      "url": "https://stock.dmitea.com/"
+    },
+    "dmit_qixi": {
+      "enabled": true,
+      "kind": "qixi",
+      "vendor_group": "DMIT",
+      "url": "https://stock.qixi.me/"
+    },
+    "bwh_official": {
+      "enabled": true,
+      "kind": "bwh_official",
+      "vendor_group": "搬瓦工",
+      "url": "https://bwh81.net/cart.php",
+      "fallback_urls": [
+        "https://bwh88.net/cart.php"
+      ]
+    },
+    "bwh_bwh91": {
+      "enabled": true,
+      "kind": "bwh91",
+      "vendor_group": "搬瓦工",
+      "url": "https://stock.bwh91.com/"
+    },
+    "bwh_bwgnet_api": {
+      "enabled": true,
+      "kind": "bwgnet_api",
+      "vendor_group": "搬瓦工",
+      "url": "https://stock.bwg.net/api/products"
+    },
+    "zgo_optimised": {
+      "enabled": true,
+      "kind": "zgocloud",
+      "vendor_group": "ZgoCloud",
+      "url": "https://clients.zgovps.com/index.php?/cart/los-angeles-amd-optimised-vps/"
+    },
+    "zgo_special": {
+      "enabled": true,
+      "kind": "zgocloud",
+      "vendor_group": "ZgoCloud",
+      "url": "https://clients.zgovps.com/index.php?/cart/special-offer/"
+    },
+    "tg_dmit_cn": {
+      "enabled": true,
+      "kind": "telegram",
+      "vendor_group": "TG频道",
+      "channel": "DMIT_INC_CN",
+      "channel_role": "dmit_official",
+      "url": "https://t.me/s/DMIT_INC_CN"
+    },
+    "tg_bwh_news": {
+      "enabled": true,
+      "kind": "telegram",
+      "vendor_group": "TG频道",
+      "channel": "BandwagonHostNews",
+      "channel_role": "bwh_official",
+      "url": "https://t.me/s/BandwagonHostNews"
+    },
+    "tg_zgovps": {
+      "enabled": true,
+      "kind": "telegram",
+      "vendor_group": "TG频道",
+      "channel": "ZGOVPS",
+      "channel_role": "zgo_official",
+      "url": "https://t.me/s/ZGOVPS"
+    },
+    "tg_hostmonit": {
+      "enabled": true,
+      "kind": "telegram",
+      "vendor_group": "TG频道",
+      "channel": "hostmonit",
+      "channel_role": "aggregator",
+      "url": "https://t.me/s/hostmonit"
+    },
+    "tg_vpsrestock": {
+      "enabled": true,
+      "kind": "telegram",
+      "vendor_group": "TG频道",
+      "channel": "vpsrestock_com",
+      "channel_role": "aggregator",
+      "url": "https://t.me/s/vpsrestock_com"
+    },
+    "nodeseek_rss": {
+      "enabled": true,
+      "kind": "nodeseek_rss",
+      "vendor_group": "社区RSS",
+      "url": "https://rss.nodeseek.com/"
+    }
+  }
+}
